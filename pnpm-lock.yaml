@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@dj-meyers/gale-wings':
-        specifier: ^2.2.0
-        version: 2.2.0
+        specifier: ^4.1.0
+        version: 4.1.0
       '@dj-meyers/gale-wings--api-types':
-        specifier: ^0.5.0
-        version: 0.5.0
+        specifier: ^3.0.0
+        version: 3.0.0
       '@trpc/client':
         specifier: ^11.12.0
         version: 11.18.0(@trpc/server@11.18.0(typescript@5.9.3))(typescript@5.9.3)
@@ -82,11 +82,11 @@ packages:
     resolution: {integrity: sha512-wPlQDxEmlDg5IxhJPuxXr3Vy9AjYq5xCvFWGJyD7w7Np8ZGu+Mc+97LCoEc/+AYCo2IDpKioiH0/c/mj5ZR9Uw==}
     engines: {node: '>=16.11.0'}
 
-  '@dj-meyers/gale-wings--api-types@0.5.0':
-    resolution: {integrity: sha512-cGvNnZX7iS5ekKcgFLmEzmhDUmC3/5groJI/BwoHm1qCQ9/vwb5oVe+0yK547HCGqgaiKbDDbYbO21znzdJErA==, tarball: https://npm.pkg.github.com/download/@dj-meyers/gale-wings--api-types/0.5.0/3ecef05904b31b62d4a1cf57ccd7b0f7ac291eee}
+  '@dj-meyers/gale-wings--api-types@3.0.0':
+    resolution: {integrity: sha512-vLKNLOyQp87Vrg+YHS9F3tyND1QW+46Zv0B43NfEuIFU46JsRW4Y8mkuSY9XQXPJbaP9aQSXiTfP8no0sTY8ng==, tarball: https://npm.pkg.github.com/download/@dj-meyers/gale-wings--api-types/3.0.0/764f6aed8f70681b119469c30c918598e1b7fc31}
 
-  '@dj-meyers/gale-wings@2.2.0':
-    resolution: {integrity: sha512-KxsSqyRE8lw4+bDe+hFHVx2Oz7Ez1qinD5b3L6zsMDO0xcdSJXdZiQJn6mDfn38sOg2dfGXp3WmQf8S1xdVikw==, tarball: https://npm.pkg.github.com/download/@dj-meyers/gale-wings/2.2.0/e1b8e51d5adc87510b321a948e0f31fab3ed0ac7}
+  '@dj-meyers/gale-wings@4.1.0':
+    resolution: {integrity: sha512-AcOiFNxvfDYidlf6/D7mB2FZCijY3xEeDfcyBRcG6v1RRzLn+9nKaolXx68QlS6EI9GsgNbBpSiqU+Z/a+STFg==, tarball: https://npm.pkg.github.com/download/@dj-meyers/gale-wings/4.1.0/61d45c4032fb1117227780216aa868ed35a97f21}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -280,20 +280,20 @@ packages:
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
 
-  '@pkmn/data@0.10.11':
-    resolution: {integrity: sha512-WZiOOZEdIJybC1M2EJVazx+OKH5Hh544cPhNnjgNjn3B0LORP82YkL4jpZqkww+NoIHIXMvJBYLKg3GZBNm4kQ==}
+  '@pkmn/data@0.11.2':
+    resolution: {integrity: sha512-AEXzD/9MwCS1Pb/mvEJWOtWE4aePNbMwnZzsKwvKlmDUbe63vEKOLHpSLnixZC6D03BWMVa5mvBKC6ft+jhE4g==}
 
-  '@pkmn/dex-types@0.10.11':
-    resolution: {integrity: sha512-6hvvi/iHCdBbUGK7RmWPCKuZGujEC+1elvxcLK2BpL/j7Q0roSuC33xrodDsyg2EuyJ5szGunzRtFztyrtb7aQ==}
+  '@pkmn/dex-types@0.11.2':
+    resolution: {integrity: sha512-sf8+bQGGxs/3WqDhh+ZDJ4deWIIxM1HiiAm2V5elV5OCDuJBV/4rASDhYslA7cDajkmgGYwxIiveADdLnJipBw==}
 
-  '@pkmn/dex@0.10.11':
-    resolution: {integrity: sha512-htR2Etf3WCiu4k4ukmyYD94do97sTm9LfmxJ8tg2uuPGJsZ98ZZGlJFUZNltfXU0pO61ItiU6obRXTw05qipDQ==}
+  '@pkmn/dex@0.11.2':
+    resolution: {integrity: sha512-QhIRLbOHwja5rzhEjEn2EcQMUi0r5uNkNXKKmit2FjsjilnDS0Y1E6v9iFAZlVoX2PozckDhHXZbaFvoAfoIkg==}
 
-  '@pkmn/mods@0.10.11':
-    resolution: {integrity: sha512-Ub1ND9Fz24PZySkCFSns5cU4bZKeMk+6B6zcg2F4FViOJLB+qtU5zv65zD7bfoe/cBIclki4vj5YZ+u0s04rIg==}
+  '@pkmn/mods@0.11.2':
+    resolution: {integrity: sha512-Axs7JnH1JLd4TxVG7377vIIeymkKI7JWbe5WL72+/mMJD1sSM9XuqNWwmFqVQyP60wASq0VErUUsVp/0+9rpTA==}
 
-  '@pkmn/types@4.0.0':
-    resolution: {integrity: sha512-gR2s/pxJYEegek1TtsYCQupNR3d5hMlcJFsiD+2LyfKr4tc+gETTql47tWLX5mFSbPcbXh7f4+7txlMIDoZx/g==}
+  '@pkmn/types@5.0.0':
+    resolution: {integrity: sha512-kO/o0SfNBwFrsS3IkWJUlTpCBD+2ydVlvGeARbJ5pzZ3YABVXhDbqJCQUX5gRUp9uaWWQoa4gUqQT4LAqCE8Ng==}
 
   '@rolldown/binding-android-arm64@1.0.3':
     resolution: {integrity: sha512-454rs7jHngixp/NMxd5srYD57OnzSlZ/eFTETjORQHLwJG1lRtmNOJcBerZlfu4GjKqeq8aCCIQrMdHyhI51Hw==}
@@ -409,8 +409,8 @@ packages:
     resolution: {integrity: sha512-xzvBr1Q1c4lCe7i6sRnrofxeO1QTP/LKQ6A6qy0iB4x5yfiSfARMEQEghojzTNALDTcv8En04qYNIco9/K9eZQ==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@smogon/calc@0.11.0':
-    resolution: {integrity: sha512-ixP+IgQhI12R68FXxyt8+f4EZM/jdqBXZ2oCKu5zuUWXls4kYbIVdgE7t6+pkn/y6VxU+cXJhRgMkiU7wG8JHQ==}
+  '@smogon/calc@0.12.0':
+    resolution: {integrity: sha512-rNkdYV/ZGIugxD+hZlHdDaZLdGPYRIm+AaMFM18X2T2Pf8jpuuro9aoeiaZh51zcRR4tN3NRjSPoEXZ5ZDTuuA==}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -1125,14 +1125,14 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@dj-meyers/gale-wings--api-types@0.5.0': {}
+  '@dj-meyers/gale-wings--api-types@3.0.0': {}
 
-  '@dj-meyers/gale-wings@2.2.0':
+  '@dj-meyers/gale-wings@4.1.0':
     dependencies:
-      '@pkmn/data': 0.10.11
-      '@pkmn/dex': 0.10.11
-      '@pkmn/mods': 0.10.11
-      '@smogon/calc': 0.11.0
+      '@pkmn/data': 0.11.2
+      '@pkmn/dex': 0.11.2
+      '@pkmn/mods': 0.11.2
+      '@smogon/calc': 0.12.0
       zod: 4.4.3
 
   '@emnapi/core@1.10.0':
@@ -1254,23 +1254,23 @@ snapshots:
 
   '@pinojs/redact@0.4.0': {}
 
-  '@pkmn/data@0.10.11':
+  '@pkmn/data@0.11.2':
     dependencies:
-      '@pkmn/dex-types': 0.10.11
+      '@pkmn/dex-types': 0.11.2
 
-  '@pkmn/dex-types@0.10.11':
+  '@pkmn/dex-types@0.11.2':
     dependencies:
-      '@pkmn/types': 4.0.0
+      '@pkmn/types': 5.0.0
 
-  '@pkmn/dex@0.10.11':
+  '@pkmn/dex@0.11.2':
     dependencies:
-      '@pkmn/dex-types': 0.10.11
+      '@pkmn/dex-types': 0.11.2
 
-  '@pkmn/mods@0.10.11':
+  '@pkmn/mods@0.11.2':
     dependencies:
-      '@pkmn/dex-types': 0.10.11
+      '@pkmn/dex-types': 0.11.2
 
-  '@pkmn/types@4.0.0': {}
+  '@pkmn/types@5.0.0': {}
 
   '@rolldown/binding-android-arm64@1.0.3':
     optional: true
@@ -1334,7 +1334,7 @@ snapshots:
 
   '@sapphire/snowflake@3.5.5': {}
 
-  '@smogon/calc@0.11.0':
+  '@smogon/calc@0.12.0':
     dependencies:
       '@types/node': 18.19.130
 
